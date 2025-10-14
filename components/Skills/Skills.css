@@ -1,0 +1,37 @@
+.skills {
+  background-color: var(--bg-purple);
+  padding: 4rem 2rem;
+  display: flex;
+  justify-content: center;
+}
+
+.skills-container {
+  max-width: 800px;
+  width: 100%;
+  text-align: center;
+}
+
+.skills h2 {
+  font-size: 2rem;
+  color: var(--primary-color);
+  margin-bottom: 2rem;
+  font-family: 'Playfair Display', serif;
+}
+
+.skills-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1.2rem;
+  list-style: none;
+  padding: 0;
+}
+
+.skills-list li {
+  background-color: var(--soft-green);
+  color: var(--text-dark);
+  padding: 0.8rem;
+  border-radius: 8px;
+  font-weight: 500;
+  font-size: 1rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
